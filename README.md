@@ -56,6 +56,7 @@ The Web Audio API provides a powerful and versatile system for controlling audio
 - [Web Audio API - Samples](http://webaudioapi.com/samples/) - Nice small set of examples showcasing different examples of the Web Audio API (samples from the [book](https://www.amazon.com/gp/product/1449332684/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1449332684&linkCode=as2&tag=jonahvsweb-20&linkId=bac8d2199c36d9d1bc2cf5d1b1facb87)). 
 - [Tonalux Audio Analyzer](https://tonalux.org/analyzer.html) - open source (MIT) in-browser audio analyzer (LUFS, True Peak, BPM, key, spectrum, stereo). [Source](https://github.com/Exenye/tonalux-analyzer).
 - [Audio Visualizer Online](https://audiovisualizeronline.com/) - Browser-local Web Audio API & WebCodecs audio visualizer with spectrum bars, waveforms, Cricut SVG export, and client-side MP4/WebM rendering. [Source](https://github.com/soler-yang/webcodecs-audio-visualizer-starter).
+- [The Audio Stuff Spectrum Analyzer](https://theaudiostuff.com/tools/spectrum-analyzer/) - Live microphone spectrum in the browser, with FFT, 1/3-octave RTA and spectrogram views, peak frequency and note name. Free, no sign-up, nothing uploaded.
 
 ## License 
 
