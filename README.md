@@ -57,6 +57,8 @@ The Web Audio API provides a powerful and versatile system for controlling audio
 - [Tonalux Audio Analyzer](https://tonalux.org/analyzer.html) - open source (MIT) in-browser audio analyzer (LUFS, True Peak, BPM, key, spectrum, stereo). [Source](https://github.com/Exenye/tonalux-analyzer).
 - [Audio Visualizer Online](https://audiovisualizeronline.com/) - Browser-local Web Audio API & WebCodecs audio visualizer with spectrum bars, waveforms, Cricut SVG export, and client-side MP4/WebM rendering. [Source](https://github.com/soler-yang/webcodecs-audio-visualizer-starter).
 
+- [RevDyno Car Engine Simulator](https://carenginesimulator.com/) - Free browser-based car engine sound simulator using Web Audio API spatial convolution (Tunnel, Garage, Canyon, Dyno), multi-RPM thermodynamic banks, and real-time overdrive/backfire synthesis. [Source](https://github.com/naive-one/engine-firing-order-acoustics).
+
 ## License 
 
 See [LICENSE](LICENSE.txt) for more information.
